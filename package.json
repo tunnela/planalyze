@@ -1,0 +1,15 @@
+{
+  "name": "planalyze",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --mode development"
+  },
+  "devDependencies": {
+    "vite": "^7.2.0"
+  }
+}
