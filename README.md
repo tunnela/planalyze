@@ -13,7 +13,7 @@ A simple browser demo that analyzes floor plan images using the **GROQ API** and
    ```
 
 3. **Add your GROQ API key**:
-   Create a file named `secrets.js` in the project root with the following content:
+   Create a file named `secrets.js` in the `src/` folder with the following content:
 
    ```js
    window.GROQ_API_KEY = "your_groq_api_key_here";
